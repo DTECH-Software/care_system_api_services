@@ -265,7 +265,7 @@ public class AssistedUserResolver {
                 WHERE wu.username = :username
                   AND wu.status = 'ACTIVE'
                   AND wu.login_status = 'ACTIVE'
-                  AND UPPER(wur.code) IN ('HRADMIN', 'HR', 'SUPERADMIN')
+                  AND UPPER(wur.code) IN ('HR_ADMIN', 'HR', 'SUPERADMIN','DevTest')
                 """)
                 .setParameter("username", username.trim())
                 .getSingleResult();
