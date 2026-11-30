@@ -39,7 +39,8 @@ import java.util.concurrent.atomic.AtomicBoolean;
 @RequiredArgsConstructor
 public class TokenServiceImpl implements TokenService {
     private static final String WEB_TOKEN_USERNAME_PREFIX = "WEB:";
-    private static final List<String> ASSISTED_LOGIN_ROLES = List.of("HRADMIN", "HR", "SUPERADMIN");
+    private static final List<String> ASSISTED_LOGIN_ROLES = List.of(
+            "HRADMIN", "HR_ADMIN", "HR", "SUPERADMIN", "DEVTEST");
 
     @Autowired
     private final JwtUtil jwtUtil;
