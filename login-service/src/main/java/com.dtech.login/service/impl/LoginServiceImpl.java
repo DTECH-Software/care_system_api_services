@@ -57,7 +57,8 @@ import java.util.Optional;
 public class LoginServiceImpl implements LoginService {
     private static final String WEB_TOKEN_USERNAME_PREFIX = "WEB:";
     private static final String DUMMY_MOBILE_PREFIX = "0000";
-    private static final List<String> ASSISTED_LOGIN_ROLES = List.of("HRADMIN", "HR", "SUPERADMIN");
+    private static final List<String> ASSISTED_LOGIN_ROLES = List.of(
+            "HRADMIN", "HR_ADMIN", "HR", "SUPERADMIN", "DEVTEST");
 
     @Autowired
     private final ApplicationUserRepository applicationUserRepository;
